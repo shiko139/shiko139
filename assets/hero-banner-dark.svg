@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Shady Ehab — AI Engineer &amp; Business Transformation Specialist">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#8957E5" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="60%" stop-color="#A371F7"/>
+      <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+    <linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8957E5" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="84%" cy="52%" r="44%">
+      <stop offset="0%" stop-color="#8957E5" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8957E5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="68%" cy="90%" r="30%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#58A6FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+    <style>
+      @keyframes pulseNode {
+        0%, 100% { opacity: 0.55; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.22); }
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes barScan {
+        0% { transform: translateX(-220px); opacity: 0; }
+        45% { opacity: 1; }
+        100% { transform: translateX(1200px); opacity: 0; }
+      }
+      .edge-flow { stroke-dasharray: 5 7; animation: dashFlow 3.2s linear infinite; }
+      .edge-flow-slow { stroke-dasharray: 4 10; animation: dashFlow 4.8s linear infinite; }
+      .node-pulse-a { transform-box: fill-box; transform-origin: center; animation: pulseNode 3.0s ease-in-out infinite; }
+      .node-pulse-b { transform-box: fill-box; transform-origin: center; animation: pulseNode 3.6s ease-in-out 0.8s infinite; }
+      .node-pulse-c { transform-box: fill-box; transform-origin: center; animation: pulseNode 4.1s ease-in-out 1.4s infinite; }
+      .status-dot { animation: blinkDot 2.2s ease-in-out infinite; }
+      .scan-bar { animation: barScan 6.5s ease-in-out infinite; }
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowBlue)"/>
+    <rect width="1200" height="320" fill="url(#glowPurple)"/>
+    <rect width="1200" height="320" fill="url(#glowGreen)"/>
+
+    <!-- Top scanning shimmer -->
+    <rect class="scan-bar" x="0" y="0" width="220" height="3" fill="url(#lineGlow)"/>
+
+    <!-- Subtle decorative corner geometry -->
+    <path d="M 30 28 L 30 18 L 40 18" fill="none" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 1170 28 L 1170 18 L 1160 18" fill="none" stroke="#8957E5" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 30 292 L 30 302 L 40 302" fill="none" stroke="#3FB950" stroke-opacity="0.4" stroke-width="1.5"/>
+    <path d="M 1170 292 L 1170 302 L 1160 302" fill="none" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Neural Network Architecture Graphic (Right Side) -->
+    <g transform="translate(760, 26)">
+      <!-- Subtle backdrop glass hexagon rings -->
+      <circle cx="215" cy="134" r="118" fill="none" stroke="#58A6FF" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="215" cy="134" r="78" fill="none" stroke="#8957E5" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="215" cy="134" r="146" fill="none" stroke="#3FB950" stroke-opacity="0.05" stroke-width="1"/>
+
+      <!-- Layer label captions -->
+      <text x="48" y="20" class="font-mono" font-size="9" fill="#8B949E" text-anchor="middle" letter-spacing="1.4">INPUT</text>
+      <text x="155" y="20" class="font-mono" font-size="9" fill="#8B949E" text-anchor="middle" letter-spacing="1.4">AGENTIC</text>
+      <text x="268" y="20" class="font-mono" font-size="9" fill="#8B949E" text-anchor="middle" letter-spacing="1.4">REASONING</text>
+      <text x="368" y="20" class="font-mono" font-size="9" fill="#8B949E" text-anchor="middle" letter-spacing="1.4">IMPACT</text>
+
+      <!-- Static synapses -->
+      <g stroke="#58A6FF" stroke-opacity="0.22" stroke-width="1.15">
+        <line x1="48" y1="68" x2="155" y2="54"/>
+        <line x1="48" y1="68" x2="155" y2="112"/>
+        <line x1="48" y1="68" x2="155" y2="168"/>
+        <line x1="48" y1="134" x2="155" y2="54"/>
+        <line x1="48" y1="134" x2="155" y2="112"/>
+        <line x1="48" y1="134" x2="155" y2="168"/>
+        <line x1="48" y1="134" x2="155" y2="222"/>
+        <line x1="48" y1="202" x2="155" y2="112"/>
+        <line x1="48" y1="202" x2="155" y2="168"/>
+        <line x1="48" y1="202" x2="155" y2="222"/>
+      </g>
+      <g stroke="#8957E5" stroke-opacity="0.26" stroke-width="1.15">
+        <line x1="155" y1="54" x2="268" y2="80"/>
+        <line x1="155" y1="54" x2="268" y2="138"/>
+        <line x1="155" y1="112" x2="268" y2="80"/>
+        <line x1="155" y1="112" x2="268" y2="138"/>
+        <line x1="155" y1="112" x2="268" y2="196"/>
+        <line x1="155" y1="168" x2="268" y2="80"/>
+        <line x1="155" y1="168" x2="268" y2="138"/>
+        <line x1="155" y1="168" x2="268" y2="196"/>
+        <line x1="155" y1="222" x2="268" y2="138"/>
+        <line x1="155" y1="222" x2="268" y2="196"/>
+      </g>
+      <g stroke="#3FB950" stroke-opacity="0.26" stroke-width="1.15">
+        <line x1="268" y1="80" x2="368" y2="104"/>
+        <line x1="268" y1="80" x2="368" y2="168"/>
+        <line x1="268" y1="138" x2="368" y2="104"/>
+        <line x1="268" y1="138" x2="368" y2="168"/>
+        <line x1="268" y1="196" x2="368" y2="104"/>
+        <line x1="268" y1="196" x2="368" y2="168"/>
+      </g>
+
+      <!-- Active animated signal paths -->
+      <path class="edge-flow" d="M 48 68 L 155 112 L 268 80 L 368 104" fill="none" stroke="#58A6FF" stroke-opacity="0.85" stroke-width="1.7"/>
+      <path class="edge-flow-slow" d="M 48 134 L 155 168 L 268 138 L 368 168" fill="none" stroke="#A371F7" stroke-opacity="0.85" stroke-width="1.7"/>
+      <path class="edge-flow" d="M 48 202 L 155 222 L 268 196 L 368 104" fill="none" stroke="#3FB950" stroke-opacity="0.7" stroke-width="1.5"/>
+
+      <!-- Nodes: Input Layer -->
+      <circle class="node-pulse-a" cx="48" cy="68" r="8" fill="#58A6FF" fill-opacity="0.22"/>
+      <circle cx="48" cy="68" r="4.5" fill="#58A6FF" stroke="#0D1117" stroke-width="1.5"/>
+      <circle class="node-pulse-b" cx="48" cy="134" r="8" fill="#58A6FF" fill-opacity="0.22"/>
+      <circle cx="48" cy="134" r="4.5" fill="#58A6FF" stroke="#0D1117" stroke-width="1.5"/>
+      <circle class="node-pulse-c" cx="48" cy="202" r="8" fill="#58A6FF" fill-opacity="0.22"/>
+      <circle cx="48" cy="202" r="4.5" fill="#58A6FF" stroke="#0D1117" stroke-width="1.5"/>
+
+      <!-- Nodes: Hidden Layer 1 -->
+      <circle cx="155" cy="54" r="5" fill="#161B22" stroke="#58A6FF" stroke-width="1.8"/>
+      <circle class="node-pulse-b" cx="155" cy="112" r="10" fill="#8957E5" fill-opacity="0.24"/>
+      <circle cx="155" cy="112" r="5.5" fill="#A371F7" stroke="#0D1117" stroke-width="1.5"/>
+      <circle class="node-pulse-a" cx="155" cy="168" r="10" fill="#58A6FF" fill-opacity="0.24"/>
+      <circle cx="155" cy="168" r="5.5" fill="#58A6FF" stroke="#0D1117" stroke-width="1.5"/>
+      <circle cx="155" cy="222" r="5" fill="#161B22" stroke="#8957E5" stroke-width="1.8"/>
+
+      <!-- Nodes: Hidden Layer 2 -->
+      <circle class="node-pulse-c" cx="268" cy="80" r="10" fill="#8957E5" fill-opacity="0.24"/>
+      <circle cx="268" cy="80" r="5.5" fill="#A371F7" stroke="#0D1117" stroke-width="1.5"/>
+      <circle class="node-pulse-a" cx="268" cy="138" r="11" fill="#58A6FF" fill-opacity="0.25"/>
+      <circle cx="268" cy="138" r="6" fill="#F0F6FC" stroke="#58A6FF" stroke-width="2"/>
+      <circle class="node-pulse-b" cx="268" cy="196" r="10" fill="#8957E5" fill-opacity="0.24"/>
+      <circle cx="268" cy="196" r="5.5" fill="#A371F7" stroke="#0D1117" stroke-width="1.5"/>
+
+      <!-- Nodes: Output Layer -->
+      <circle class="node-pulse-a" cx="368" cy="104" r="11" fill="#3FB950" fill-opacity="0.26"/>
+      <circle cx="368" cy="104" r="6" fill="#3FB950" stroke="#0D1117" stroke-width="1.5"/>
+      <circle class="node-pulse-c" cx="368" cy="168" r="11" fill="#3FB950" fill-opacity="0.26"/>
+      <circle cx="368" cy="168" r="6" fill="#3FB950" stroke="#0D1117" stroke-width="1.5"/>
+
+      <!-- Floating code/metric chip -->
+      <rect x="116" y="242" width="194" height="24" rx="12" fill="#161B22" fill-opacity="0.92" stroke="#30363D" stroke-width="1"/>
+      <text x="213" y="258" class="font-mono" font-size="10.5" fill="#8B949E" text-anchor="middle">
+        <tspan fill="#3FB950">●</tspan> system.status: <tspan fill="#F0F6FC">production</tspan>
+      </text>
+    </g>
+
+    <!-- Left Content Column -->
+    <g transform="translate(64, 48)">
+      <!-- Top status pill -->
+      <rect x="0" y="0" width="292" height="28" rx="14" fill="#161B22" fill-opacity="0.9" stroke="#30363D" stroke-width="1"/>
+      <circle class="status-dot" cx="16" cy="14" r="4" fill="#3FB950"/>
+      <text x="28" y="18" class="font-mono" font-size="11" fill="#8B949E" letter-spacing="1.2">EGYPT  ·  AI &amp; BUSINESS TRANSFORMATION</text>
+
+      <!-- Main Name -->
+      <text x="0" y="102" class="font-sans" font-size="56" font-weight="800" fill="#F0F6FC" letter-spacing="-1.2">Shady Ehab</text>
+
+      <!-- Gradient Title -->
+      <text x="2" y="138" class="font-mono" font-size="16" font-weight="700" fill="url(#accentText)" letter-spacing="2.2">AI ENGINEER  ·  BUSINESS TRANSFORMATION SPECIALIST</text>
+
+      <!-- Divider accent line -->
+      <rect x="2" y="158" width="110" height="3" rx="1.5" fill="url(#accentText)"/>
+      <rect x="118" y="158" width="24" height="3" rx="1.5" fill="#3FB950" fill-opacity="0.8"/>
+
+      <!-- Main Tagline -->
+      <text x="2" y="192" class="font-sans" font-size="19" font-weight="500" fill="#C9D1D9">Building AI-Powered Business Solutions</text>
+
+      <!-- Code-inspired footer metadata -->
+      <text x="2" y="224" class="font-mono" font-size="12.5" fill="#8B949E">
+        <tspan fill="#58A6FF">&lt;</tspan>agentic_ai<tspan fill="#58A6FF"> /&gt;</tspan>
+        <tspan dx="10" fill="#30363D">|</tspan>
+        <tspan dx="10" fill="#A371F7">&lt;</tspan>enterprise_systems<tspan fill="#A371F7"> /&gt;</tspan>
+        <tspan dx="10" fill="#30363D">|</tspan>
+        <tspan dx="10" fill="#3FB950">&lt;</tspan>industrial_ai<tspan fill="#3FB950"> /&gt;</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" role="img" aria-label="Animated tagline cycling through Shady Ehab's engineering specialties">
+  <defs>
+    <linearGradient id="chipBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#8250DF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0.45"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes phraseCycle {
+        0%   { opacity: 0; transform: translateY(6px); }
+        3%   { opacity: 1; transform: translateY(0); }
+        17%  { opacity: 1; transform: translateY(0); }
+        20%  { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .p1 { opacity: 0; animation: phraseCycle 20s ease-in-out 0s infinite; }
+      .p2 { opacity: 0; animation: phraseCycle 20s ease-in-out 4s infinite; }
+      .p3 { opacity: 0; animation: phraseCycle 20s ease-in-out 8s infinite; }
+      .p4 { opacity: 0; animation: phraseCycle 20s ease-in-out 12s infinite; }
+      .p5 { opacity: 0; animation: phraseCycle 20s ease-in-out 16s infinite; }
+      .caret { animation: cursorBlink 1s steps(1) infinite; }
+    </style>
+  </defs>
+  <rect x="6" y="4" width="888" height="40" rx="20" fill="#F6F8FA" stroke="url(#chipBorder)" stroke-width="1.2"/>
+  <text x="34" y="29" class="mono" font-size="14" font-weight="700" fill="#1A7F37">&gt;_</text>
+  <g text-anchor="middle">
+    <text class="mono p1" x="450" y="29" font-size="16" font-weight="600" fill="#1F2328" letter-spacing="0.4">Engineering Intelligent Systems</text>
+    <text class="mono p2" x="450" y="29" font-size="16" font-weight="600" fill="#1F2328" letter-spacing="0.4">Building Agentic AI Solutions</text>
+    <text class="mono p3" x="450" y="29" font-size="16" font-weight="600" fill="#1F2328" letter-spacing="0.4">Transforming Businesses Through AI</text>
+    <text class="mono p4" x="450" y="29" font-size="16" font-weight="600" fill="#1F2328" letter-spacing="0.4">Turning Complex Problems Into Scalable Solutions</text>
+    <text class="mono p5" x="450" y="29" font-size="16" font-weight="600" fill="#1F2328" letter-spacing="0.4">Bridging Engineering, AI &amp; Business</text>
+  </g>
+  <rect class="caret" x="856" y="16" width="8" height="16" rx="1.5" fill="#0969DA"/>
+</svg>
